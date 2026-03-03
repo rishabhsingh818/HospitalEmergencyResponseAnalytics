@@ -1,0 +1,21 @@
+patient_race,patient_gender,total_admissions,avg_waittime
+White,M,1296,35.25
+White,F,1270,34.98661417322835
+African American,M,1028,35.83560311284047
+African American,F,917,35.29880043620501
+Two or More Races,M,788,35.380710659898476
+Two or More Races,F,767,35.315514993481095
+Asian,M,544,35.470588235294116
+Declined to Identify,M,531,35.19774011299435
+Asian,F,511,35.019569471624266
+Declined to Identify,F,494,34.67611336032389
+Pacific Islander,F,276,34.8731884057971
+Pacific Islander,M,272,34.411764705882355
+Native American/Alaska Native,F,252,35.63095238095238
+Native American/Alaska Native,M,246,35.75609756097561
+African American,NC,6,44.0
+Asian,NC,5,39.0
+Declined to Identify,NC,5,34.4
+White,NC,5,27.8
+Two or More Races,NC,2,42.5
+Pacific Islander,NC,1,37.0

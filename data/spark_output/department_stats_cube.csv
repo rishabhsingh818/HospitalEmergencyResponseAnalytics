@@ -1,0 +1,9 @@
+department_name,total_admissions,avg_waittime,avg_satisfaction
+,5400,35.29314814814815,nan
+General Practice,1840,34.9125,nan
+Orthopedics,995,34.982914572864324,nan
+Physiotherapy,276,36.56521739130435,nan
+Cardiology,248,35.354838709677416,nan
+Neurology,193,36.803108808290155,nan
+Gastroenterology,178,35.831460674157306,nan
+Renal,86,34.69767441860465,nan
